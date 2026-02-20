@@ -1,0 +1,17 @@
+{
+  "name": "e4-m6-ejercicio",
+  "version": "1.0.0",
+  "description": "Libro de visitas con persistencia en JSON",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1",
+    "hbs": "^4.2.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

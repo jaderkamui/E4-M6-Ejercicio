@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Libro de Visitas</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+    h1 { text-align: center; }
+    form { margin: 30px 0; padding: 20px; background: #f8f9fa; border-radius: 8px; }
+    input, textarea { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; }
+    button { padding: 12px 24px; background: #4CAF50; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #45a049; }
+    .mensaje { border-bottom: 1px solid #eee; padding: 15px 0; }
+    .usuario { font-weight: bold; color: #2c3e50; }
+    .fecha { color: #7f8c8d; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <h1>Libro de Visitas</h1>
+
+  <form action="/nuevo-mensaje" method="POST">
+    <input type="text" name="usuario" placeholder="Tu nombre" required>
+    <textarea name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+    <button type="submit">Enviar Mensaje</button>
+  </form>
+
+  <h2>Mensajes</h2>
+  <div id="mensajes">
+    <!-- Aquí se insertarán los mensajes renderizados -->
+    {{{htmlMensajes}}}
+  </div>
+
+</body>
+</html>
